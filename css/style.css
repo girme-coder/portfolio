@@ -10,6 +10,10 @@
     --color-accent-hover: hsl(172, 43%, 28%);
 }
 
+* {
+    box-sizing: border-box;
+}
+
 html {
     font-size: 16px;
 }
@@ -20,6 +24,36 @@ body {
     font-family: "Poppins", Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+footer {
+    margin-top: 2rem;
+    padding: 1.5rem 1rem;
+    text-align: center;
+}
+
+#logo,
+header img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header img {
+    border: 4px solid white;
+    border-radius: 50%;
 }
 
 h1,
@@ -52,8 +86,16 @@ a {
 }
 
 nav a {
+    border: 2px solid var(--color-primary);
+    display: inline-block;
     font-weight: 600;
-    padding: 0.25rem 0.5rem;
+    margin: 0.25rem;
+    padding: 0.4rem 0.75rem;
+}
+
+label[for^="lvl"] {
+    display: inline-block;
+    width: 7rem;
 }
 
 a:link {
@@ -87,6 +129,7 @@ a:active {
     cursor: pointer;
     font: inherit;
     font-size: 1rem;
+    margin: 0.25rem;
     padding: 0.6rem 1rem;
 }
 
@@ -104,10 +147,35 @@ a:active {
 
 .card {
     background-color: white;
+    border: 1px solid var(--color-primary-tint);
+    margin: 1.5rem 0;
+    padding: 1.25rem;
+}
+
+.card img,
+.card video {
+    display: block;
+    height: auto;
+    max-width: 100%;
 }
 
 .card > p {
     margin: 0.75rem 0;
+}
+
+section,
+aside {
+    margin: 1.5rem 0;
+    padding: 1rem;
+}
+
+aside {
+    border-left: 6px solid var(--color-accent);
+}
+
+iframe {
+    display: block;
+    max-width: 100%;
 }
 
 h2 + p {
@@ -127,6 +195,13 @@ textarea {
     border: 1px solid var(--color-primary);
     font: inherit;
     font-size: 1rem;
+    padding: 0.5rem;
+}
+
+fieldset {
+    border: 1px solid var(--color-muted);
+    margin: 1rem 0;
+    padding: 1rem;
 }
 
 abbr[title] {
@@ -170,6 +245,27 @@ ol > li:first-child {
 
 tbody tr:nth-child(even) {
     background-color: var(--color-primary-tint);
+}
+
+table {
+    background-color: white;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+}
+
+th,
+td {
+    border: 1px solid var(--color-muted);
+    padding: 0.5rem;
+}
+
+caption {
+    font-weight: 600;
+    padding: 0.5rem;
+}
+
+ul ul {
+    list-style-type: square;
 }
 
 #contact {
