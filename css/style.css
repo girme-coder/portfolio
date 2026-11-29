@@ -6,6 +6,8 @@
     --color-muted: rgb(97, 112, 128);
     --color-primary-tint: rgba(31, 95, 168, 0.12);
     --color-accent: hsl(172, 43%, 35%);
+    --color-primary-hover: hsl(213, 68%, 32%);
+    --color-accent-hover: hsl(172, 43%, 28%);
 }
 
 html {
@@ -54,6 +56,23 @@ nav a {
     padding: 0.25rem 0.5rem;
 }
 
+a:link {
+    color: var(--color-primary);
+}
+
+a:visited {
+    color: var(--color-accent);
+}
+
+a:hover {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
+
+a:active {
+    color: var(--color-text);
+}
+
 .tagline {
     color: var(--color-muted);
     font-size: 1.2rem;
@@ -75,6 +94,14 @@ nav a {
     background-color: var(--color-accent);
 }
 
+.btn:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-accent-hover);
+}
+
 .card {
     background-color: white;
 }
@@ -89,6 +116,60 @@ h2 + p {
 
 legend ~ label {
     font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 1px solid var(--color-primary);
+    font: inherit;
+    font-size: 1rem;
+}
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
+[class*="btn"] {
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+a[href^="https"]::after {
+    content: " ↗";
+}
+
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+a[download]::before {
+    content: "⬇ ";
+}
+
+h2::before {
+    color: var(--color-accent);
+    content: "// ";
+}
+
+h2 + p::first-line {
+    font-weight: 700;
+}
+
+ol > li:first-child {
+    font-weight: 700;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--color-primary-tint);
 }
 
 #contact {
