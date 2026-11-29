@@ -3,6 +3,7 @@
 :root {
     --color-primary: #1f5fa8;
     --color-text: rgb(38, 55, 72);
+    --color-muted: rgb(97, 112, 128);
     --color-primary-tint: rgba(31, 95, 168, 0.12);
     --color-accent: hsl(172, 43%, 35%);
 }
@@ -23,6 +24,7 @@ h1,
 h2,
 h3 {
     color: var(--color-accent);
+    font-weight: 600;
 }
 
 h1 {
@@ -34,19 +36,63 @@ h1 {
 
 h2 {
     font-size: 1.5rem;
-    font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
 h3 {
     font-size: 1.25rem;
-    font-weight: 600;
 }
 
 a {
     color: var(--color-primary);
     text-decoration: none;
+}
+
+nav a {
+    font-weight: 600;
+    padding: 0.25rem 0.5rem;
+}
+
+.tagline {
+    color: var(--color-muted);
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.btn {
+    background-color: var(--color-primary);
+    border: 0;
+    color: white;
+    cursor: pointer;
+    font: inherit;
+    font-size: 1rem;
+    padding: 0.6rem 1rem;
+}
+
+.btn-secondary {
+    background-color: var(--color-accent);
+}
+
+.card {
+    background-color: white;
+}
+
+.card > p {
+    margin: 0.75rem 0;
+}
+
+h2 + p {
+    margin-top: 0;
+}
+
+legend ~ label {
+    font-weight: 600;
+}
+
+#contact {
+    background-color: var(--color-primary-tint);
 }
 
 blockquote {

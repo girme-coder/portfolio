@@ -20,9 +20,9 @@
 
     <img src="images/profile.jpg" alt="profile pic" title="Girmay Meresu" width="200" height="200">
     
-    <p>Software Engineering student specializing in AI systems architecture, pipelines, and intelligent application design.</p>
+    <p class="tagline">Software Engineering student specializing in AI systems architecture, pipelines, and intelligent application design.</p>
 
-    <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+    <button class="btn" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
     <dialog id="hireDialog">
         <h2>Available for internships</h2>
         <p>I am available for AI/Software Engineering internships and projects.</p>
@@ -138,7 +138,7 @@
     <section id="projects">
         <h2>Projects</h2>
 
-        <article>
+        <article class="card">
             <h3 id="rag-home">Non-Agentic RAG Pipeline</h3>
 
             <img src="images/project-rag.png" alt="pipeline running on terminal" width="400" height="250">
@@ -154,7 +154,7 @@
             </code></pre>
         </article>
 
-        <article>
+        <article class="card">
             <h3 id="scraper-home">Python Web Scraper</h3>
             <img src="images/project-scraper.png" alt="VS Code window showing Python web scraper code" width="400" height="250">
             <p>A web scraping script built with Python, requests, and BeautifulSoup to parse and extract structured data from target websites.</p>
@@ -311,8 +311,8 @@
             <label for="copy">Send me a copy of this message</label>
         </fieldset>
 
-        <button type="submit">Send Message</button>
-        <button type="reset">Clear</button>
+        <button class="btn" type="submit">Send Message</button>
+        <button class="btn btn-secondary" type="reset">Clear</button>
     </form>
     </section>
 </main>
