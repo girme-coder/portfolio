@@ -1,5 +1,8 @@
+/* Portfolio Stylesheet */
 /* Palette: logo blue #1f5fa8, slate text rgb(38, 55, 72), a soft blue rgba tint,
    and a muted teal accent in hsl; paired with the existing cool light background. */
+
+/* Palette */
 :root {
     --color-primary: #1f5fa8;
     --color-text: rgb(38, 55, 72);
@@ -10,6 +13,7 @@
     --color-accent-hover: hsl(172, 43%, 28%);
 }
 
+/* Reset and base */
 * {
     box-sizing: border-box;
 }
@@ -27,9 +31,44 @@ body {
     margin: 0;
 }
 
+/* Page layout and header */
 header {
+    background-image:
+        url("../images/pattern.png"),
+        linear-gradient(135deg, var(--color-primary), var(--color-primary-hover));
+    background-repeat: repeat, no-repeat;
+    color: white;
     padding: 2rem 1rem;
     text-align: center;
+}
+
+header h1 {
+    color: white;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.82);
+}
+
+header nav a:link,
+header nav a:visited {
+    border-color: rgba(255, 255, 255, 0.6);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-color: white;
+    color: white;
+}
+
+header .btn {
+    background-color: var(--color-accent);
+    color: var(--color-text);
+}
+
+header .btn:hover {
+    background-color: var(--color-accent-hover);
 }
 
 main {
@@ -39,11 +78,18 @@ main {
 }
 
 footer {
+    background-color: var(--color-primary-hover);
+    color: rgba(255, 255, 255, 0.82);
     margin-top: 2rem;
     padding: 1.5rem 1rem;
     text-align: center;
 }
 
+dialog::backdrop {
+    background-color: rgba(15, 42, 72, 0.65);
+}
+
+/* Logo */
 #logo,
 header img {
     display: block;
@@ -80,6 +126,7 @@ h3 {
     font-size: 1.25rem;
 }
 
+/* Links */
 a {
     color: var(--color-primary);
     text-decoration: none;
@@ -115,6 +162,7 @@ a:active {
     color: var(--color-text);
 }
 
+/* Components */
 .tagline {
     color: var(--color-muted);
     font-size: 1.2rem;
@@ -159,6 +207,15 @@ a:active {
     max-width: 100%;
 }
 
+.card img {
+    opacity: 0.85;
+    transition: opacity 0.2s ease;
+}
+
+.card:hover img {
+    opacity: 1;
+}
+
 .card > p {
     margin: 0.75rem 0;
 }
@@ -171,6 +228,11 @@ aside {
 
 aside {
     border-left: 6px solid var(--color-accent);
+    background-image: radial-gradient(
+        circle at top left,
+        hsla(172, 43%, 35%, 0.16),
+        white 72%
+    );
 }
 
 iframe {
@@ -178,6 +240,7 @@ iframe {
     max-width: 100%;
 }
 
+/* Form styles */
 h2 + p {
     margin-top: 0;
 }
@@ -209,6 +272,7 @@ abbr[title] {
     text-decoration: underline dotted;
 }
 
+/* Attribute and pseudo-element selectors */
 [class*="btn"] {
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -243,6 +307,7 @@ ol > li:first-child {
     font-weight: 700;
 }
 
+/* Tables and lists */
 tbody tr:nth-child(even) {
     background-color: var(--color-primary-tint);
 }
@@ -268,8 +333,14 @@ ul ul {
     list-style-type: square;
 }
 
+/* Section and image backgrounds */
 #contact {
-    background-color: var(--color-primary-tint);
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.84)),
+        url("../images/contact-bg.jpg");
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
 }
 
 blockquote {
