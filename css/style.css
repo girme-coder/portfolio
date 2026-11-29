@@ -1,6 +1,63 @@
+/* Palette: logo blue #1f5fa8, slate text rgb(38, 55, 72), a soft blue rgba tint,
+   and a muted teal accent in hsl; paired with the existing cool light background. */
+:root {
+    --color-primary: #1f5fa8;
+    --color-text: rgb(38, 55, 72);
+    --color-primary-tint: rgba(31, 95, 168, 0.12);
+    --color-accent: hsl(172, 43%, 35%);
+}
+
+html {
+    font-size: 16px;
+}
+
 body {
     background-color: #f4f6f9;
-    font-family: Arial, sans-serif;
+    color: var(--color-text);
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--color-accent);
+}
+
+h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 0 2px 4px var(--color-primary-tint);
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+blockquote {
+    background-color: var(--color-primary-tint);
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+code,
+pre {
+    font-family: "Courier New", Courier, monospace;
 }
 
 
